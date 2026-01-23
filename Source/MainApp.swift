@@ -57,7 +57,7 @@ struct MainApp: App {
             options.enableCaptureFailedRequests = false
 
             // Configure Metrics
-            options.enableMetrics = true
+            options.experimental.enableMetrics = true
 
             // Configure Logs
             options.enableLogs = true

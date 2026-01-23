@@ -86,48 +86,47 @@ class SystemMetricsCollector {
         for (index, usage) in cpuInfo.perCoreUsage.enumerated() {
             SentrySDK.metrics.gauge(
                 key: "system.cpu.core-\(index)", value: usage,
-                attributes: [
-                    "unit": "percent"
-                ])
+                unit: .percent
+            )
         }
     }
 
     fileprivate func sendMemoryMetricsToSentry(_ memoryInfo: MemoryInfo) {
         // Send memory metrics to Sentry
         SentrySDK.metrics.gauge(
-            key: "system.memory.physical", value: memoryInfo.physicalMemory,
-            attributes: [
-                "unit": "byte"
-            ])
+            key: "system.memory.physical",
+            value: memoryInfo.physicalMemory,
+            unit: .byte
+        )
         SentrySDK.metrics.gauge(
-            key: "system.memory.used", value: memoryInfo.memoryUsed,
-            attributes: [
-                "unit": "byte"
-            ])
+            key: "system.memory.used",
+            value: memoryInfo.memoryUsed,
+            unit: .byte
+        )
         SentrySDK.metrics.gauge(
-            key: "system.memory.used.app", value: memoryInfo.appMemory,
-            attributes: [
-                "unit": "byte"
-            ])
+            key: "system.memory.used.app",
+            value: memoryInfo.appMemory,
+            unit: .byte
+        )
         SentrySDK.metrics.gauge(
-            key: "system.memory.used.wired", value: memoryInfo.wiredMemory,
-            attributes: [
-                "unit": "byte"
-            ])
+            key: "system.memory.used.wired",
+            value: memoryInfo.wiredMemory,
+            unit: .byte
+        )
         SentrySDK.metrics.gauge(
-            key: "system.memory.used.compressed", value: memoryInfo.compressedMemory,
-            attributes: [
-                "unit": "byte"
-            ])
+            key: "system.memory.used.compressed",
+            value: memoryInfo.compressedMemory,
+            unit: .byte
+        )
         SentrySDK.metrics.gauge(
-            key: "system.memory.used.cached-files", value: memoryInfo.cachedFiles,
-            attributes: [
-                "unit": "byte"
-            ])
+            key: "system.memory.used.cached-files",
+            value: memoryInfo.cachedFiles,
+            unit: .byte
+        )
         SentrySDK.metrics.gauge(
-            key: "system.memory.used.swap", value: memoryInfo.swapUsed,
-            attributes: [
-                "unit": "byte"
-            ])
+            key: "system.memory.used.swap",
+            value: memoryInfo.swapUsed,
+            unit: .byte
+        )
     }
 }

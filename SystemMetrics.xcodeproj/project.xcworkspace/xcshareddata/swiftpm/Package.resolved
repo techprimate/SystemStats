@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/getsentry/sentry-cocoa",
       "state" : {
-        "branch" : "philprime/metrics-public-api",
-        "revision" : "781a115da0e5148cf50fd8988fc9245eec850dbd"
+        "revision" : "de66bd4fa0661c81455e8ad2509ed6f0e39025dc",
+        "version" : "9.2.0"
       }
     },
     {
